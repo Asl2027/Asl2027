@@ -1,56 +1,36 @@
-# 👩‍💼 Aiswarya Sini Lal ~ Business Analyst
+# Hi, I'm Aiswarya Sini Lal
 
-Aspiring Business Analyst with hands-on experience in requirements analysis, data cleaning, dashboard design, and product-focused projects.  
-Interested in roles involving business analysis, product analytics, and decision support.
+**Final-year B.Tech Computer Science and Engineering student at IIIT Jabalpur** · 2023–2027 · Entering semester 8
 
-## 📌 What You’ll Find Here
+I am curious about how technology can solve real problems. My interests span software and product engineering, AI integration, machine learning, Python, database development, and data analytics. I enjoy learning new tools, building practical solutions, testing their behavior, and documenting what I learn.
 
-This GitHub repository showcases:
-- Business analysis projects
-- Data analysis and dashboard work
-- Case studies and product-focused analyses
-- Documentation, insights, and decision frameworks
+[**Explore my engineering portfolio →**](https://asl2027.github.io/portfolio/)
 
-All projects focus on **problem-solving, insights, and business impact** rather than heavy coding.
+## Selected projects
 
-## 🛠️ Skills & Tools
+| Project | Focus | Evidence |
+| --- | --- | --- |
+| **Aptivra Studio** | AI-integrated learning and product engineering prototype: adaptive practice, validated scoring, AI explanations and QA workflows | [Live application](https://asl2027.github.io/Aptivra-Studio/) · [Source](https://github.com/Asl2027/Aptivra-Studio) |
+| **Adaptive Cognitive Fatigue Monitoring System** | Team-developed product exploring physiological signal analysis and adaptive feedback. Patent application filed; publication pending. | [Public product documentation](https://github.com/Asl2027/Adaptive-Cognitive-Fatigue-Monitoring-System) |
+| **FreshCart Pipelines** | Data engineering, ML pipeline reliability and CI/CD: automated train–test split validation | [Repository](https://github.com/Asl2027/freshcart-pipelines) · [Verified failing test](https://github.com/Asl2027/freshcart-pipelines/actions/runs/42785099728) · [Passing test](https://github.com/Asl2027/freshcart-pipelines/actions/runs/42785651062) |
+| **Customer Churn & Revenue Impact** | SQL, DAX and Power BI dashboard for churn analysis and revenue insights | [Repository](https://github.com/Asl2027/Customer-Churn-Analysis-PowerBI) |
+| **Employee Analytics Dashboard** | Excel, Power Query, pivot tables and workforce analytics | [Repository](https://github.com/Asl2027/Employee-Analytics-Dashboard-Excel) |
 
-- **Business Analysis**: Requirements gathering, user stories, KPI definition, stakeholder analysis  
-- **Data Analysis**: Excel, Power Query, Pivot Tables, Data Cleaning  
-- **Visualization**: Dashboard design, trend analysis, reporting  
-- **Product & Research**: User research, surveys, feature prioritization  
-- **Documentation**: BRD, functional specs, process flows
+## Technical toolkit
 
-## 📂 Featured Projects
+- **Programming & databases:** Python, SQL, JavaScript, database design
+- **AI & ML:** language model integration, machine learning workflows, structured outputs, validation
+- **Engineering & quality:** Git, GitHub, GitHub Actions, Pytest, API integration, deployment
+- **Data & analytics:** Pandas, NumPy, scikit-learn, Power BI, Excel, DAX
+- **Product development:** user research, requirements, workflow design, KPI definition, documentation
 
-### Adaptive Cognitive Fatigue Monitoring System (Pre-Launch Product)
-- Analyzed user pain points using survey-based research  
-- Defined functional requirements and KPIs for a wellness product  
-- Designed mock dashboards using sample data  
-- Focused on decision-making and product insights  
+## How I approach engineering
 
-### Employee Data Cleaning & HR Analytics Dashboard
-- Cleaned and transformed raw HR data using Excel & Power Query  
-- Standardized datasets for analysis-ready reporting  
-- Built dashboards to track workforce metrics and trends
+1. Understand the user need and technical requirements.
+2. Build a focused, practical implementation.
+3. Verify results with tests and reproducible evidence.
+4. Communicate decisions, limitations and next steps clearly.
 
-### Customer Churn & Revenue Impact Dashboard
-- Built an executive-level churn analysis dashboard in Power BI
-- Defined KPIs using DAX (Churn Rate, Revenue Loss, Active vs Churned Customers)
-- Identified high-risk subscription plans driving revenue impact
-- Analyzed customer engagement vs churn behavior
-- Delivered business insights and retention recommendations
+I'm interested in opportunities to contribute to real-world software development and product engineering while continuing to learn and collaborate.
 
-## 🧠 How I Approach Problems
-
-1. Understand the business problem  
-2. Identify stakeholders and constraints  
-3. Define success metrics (KPIs)  
-4. Analyze data or user inputs  
-5. Communicate insights clearly
-
-
-<!---
-Asl2027/Asl2027 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Portfolio:** https://asl2027.github.io/portfolio/
