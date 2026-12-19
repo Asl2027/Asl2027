@@ -1,10 +1,14 @@
-# Hi, I'm Aiswarya Sini Lal
+# Aiswarya Sini Lal
+
+**Software & Product Engineering · AI Integration · Data Engineering**
 
 **Final-year B.Tech Computer Science and Engineering student at IIIT Jabalpur** · 2023–2027 · Entering semester 8
 
 I am curious about how technology can solve real problems. My interests span software and product engineering, AI integration, machine learning, Python, database development, and data analytics. I enjoy learning new tools, building practical solutions, testing their behavior, and documenting what I learn.
 
 [**Explore my engineering portfolio →**](https://asl2027.github.io/portfolio/)
+
+---
 
 ## Selected projects
 
